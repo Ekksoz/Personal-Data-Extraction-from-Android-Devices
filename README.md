@@ -93,7 +93,7 @@ Les utilisateurs réutilisent souvent le même pseudonyme sur plusieurs sites in
 
 - https://namechk.com
 - https://whatsmyname.app
-- https://usersearch.org
+- https://usersearch.com/
 
 Ces outils permettent de vérifier la présence d’un pseudo sur :
 
